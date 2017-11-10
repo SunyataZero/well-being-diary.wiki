@@ -5,3 +5,4 @@
 * Remembering Wisdom
 * Diary / Journal
 * Structure
+* Having set a positive intention is important - is this covered in the application?
