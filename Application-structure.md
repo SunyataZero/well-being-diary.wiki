@@ -18,3 +18,11 @@ Journal Entries
 * Bookmark
 * Time of day
   * either from structure or from added
+
+Local tags
+
+Global tags
+* Examples:
+  * feelings, needs
+  * friends
+  * four immeasurable minds
