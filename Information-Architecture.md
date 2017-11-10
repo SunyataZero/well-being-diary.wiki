@@ -15,7 +15,8 @@ Questions
   * Mo, Tu, We, etc (default is all days) - shortcuts for all weekdays, and for weekends
 
 Journal Entries
-* Bookmark
+* Bookmark as a good example
+* Bookmark as wanting to remember (for example gratitude)
 * Time of day
   * either from structure or from added
 
