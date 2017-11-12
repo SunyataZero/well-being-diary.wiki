@@ -13,6 +13,8 @@ Questions
 * Unstructured
 * Days of the week
   * Mo, Tu, We, etc (default is all days) - shortcuts for all weekdays, and for weekends
+* Type: Bodily actions, mental states
+  * Bodily actions ("standard") can be planned
 
 Journal Entries
 * Bookmark as a good example
