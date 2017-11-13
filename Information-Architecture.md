@@ -1,6 +1,4 @@
 
-
-
 Global reminders
 * ex: quotes
 
@@ -9,12 +7,13 @@ Filters for choosing which questions are displayed, ex how i am feeling
 Questions
 * description
 * Structured
-  * time of day
+  * **time of day** - for bodily actions
 * Unstructured
 * Days of the week
   * Mo, Tu, We, etc (default is all days) - shortcuts for all weekdays, and for weekends
-* Type: Bodily actions, mental states
+* Type: Bodily actions, **mental states**
   * Bodily actions ("standard") can be planned
+  * Mental - example: "How anxious was i today and how did i deal with it?"
 
 Journal Entries
 * Bookmark as a good example
