@@ -8,12 +8,14 @@ Questions
 * description
 * Structured
   * **time of day** - for bodily actions
+    * optionally sorting by time
 * Unstructured
 * Days of the week
   * Mo, Tu, We, etc (default is all days) - shortcuts for all weekdays, and for weekends
 * Type: Bodily actions, **mental states**
   * Bodily actions ("standard") can be planned
   * Mental - example: "How anxious was i today and how did i deal with it?"
+* Archived or active
 
 Journal Entries
 * Bookmark as a good example
