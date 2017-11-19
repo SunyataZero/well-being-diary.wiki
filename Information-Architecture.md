@@ -17,6 +17,8 @@ Questions
   * Mental - example: "How anxious was i today and how did i deal with it?"
 * Archived or active
 
+Wisdom and Insights
+
 Journal Entries
 * Bookmark as a good example
 * Bookmark as wanting to remember (for example gratitude)
