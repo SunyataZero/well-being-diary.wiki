@@ -18,6 +18,10 @@ Questions
 * Archived or active
 
 Wisdom and Insights
+* Quotes or saying
+  * Person
+* Our own experiences
+  * Gratitude
 
 Journal Entries
 * Bookmark as a good example
