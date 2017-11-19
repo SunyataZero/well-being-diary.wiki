@@ -1,3 +1,4 @@
+# Goals
 
 * Past, Present and future
 * New habits, but forming in a passive, slow way, by mindfully observing present behavior
@@ -6,3 +7,7 @@
 * Diary / Journal
 * Structure
 * Having set a positive intention is important - is this covered in the application?
+
+# Use Cases
+
+User does a small kind action (like sending a song to a friend or family member) and want to make this into a habit, or to remember to do this more often
