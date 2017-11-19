@@ -8,6 +8,9 @@
 * Structure
 * Having set a positive intention is important - is this covered in the application?
 
+## BWB alternative
+* Integrating Dharma talks, Sangha meetings, etc
+
 # Use Cases
 
 User does a small kind action (like sending a song to a friend or family member) and want to make this into a habit, or to remember to do this more often
