@@ -6,6 +6,7 @@ Filters for choosing which questions are displayed, ex how i am feeling
 
 Questions
 * description
+  * motivation for the action
 * Structured
   * **time of day** - for bodily actions
     * optionally sorting by time
