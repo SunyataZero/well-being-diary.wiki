@@ -7,6 +7,7 @@
   * remembering motivations
     * for example seeing the inter-being (connection) with others
 * Being able to see previous good instances for a question
+  * For examples of how entries can be formatted/written
   * For gratitude
   * For inspiration
 * Remembering Wisdom
