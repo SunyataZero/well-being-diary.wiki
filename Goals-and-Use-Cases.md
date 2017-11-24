@@ -1,6 +1,7 @@
 # Goals
 
-* Structure
+* Structure - the application has a structure for the users
+  * this structure may be loose, or strict, or possibly the user can set this up herself
 * New habits - forming in a passive, slow way, by mindfully observing behavior
   * seeing the positive feelings and mental states of these new habits (this will help maintain them)
   * remembering motivations
