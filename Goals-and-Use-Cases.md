@@ -5,15 +5,15 @@
   * seeing the positive feelings and mental states of these new habits (this will help maintain them)
   * remembering motivations
     * for example seeing the inter-being (connection) with others
+* Being able to see previous good instances for a question
+  * For gratitude
+  * For inspiration
 * Remembering Wisdom
   * Quotes (for example by the Buddha)
   * Remembering other perceptions (about questions or tags)
     * Ex: People may be having problems with someone, but remember a different perception of this person, it's useful to be reminded of this alternative perception by the application
-* Being able to see previous good instances for a question
-  * For gratitude
-  * For inspiration
 
-# Use Cases
+# User Scenarios
 
 ## 1
 User does a small kind action (like sending a song to a friend or family member) and want to make this into a habit, or to remember to do this more often
