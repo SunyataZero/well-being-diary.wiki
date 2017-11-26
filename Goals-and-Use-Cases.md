@@ -1,7 +1,8 @@
 # Goals
 
-* Reminding the users of a daily structure
-  * this structure may be loose, or strict, or possibly the user can set this up herself
+* Reminding the users of a daily schedule (structure)
+  * this structure may be such that the user can choose between different alternatives
+  * the goal is to support the user, not to have a strict schedule nessacarily
   * This structure can maybe be built from the habits
 * New habits - forming in a passive, slow way, by mindfully observing behavior
   * seeing the positive feelings and mental states of these new habits (this will help maintain them)
