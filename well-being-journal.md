@@ -1,6 +1,11 @@
 
 * Self-compassion
 * Self-love and kindness
+* Schedule
+* Habits
+* Practices
+* Gratitude
+* 
 
 
 
