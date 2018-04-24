@@ -2,7 +2,7 @@
 Journal name | Left side list | Central area | Growth
 ---|---|---|---
 Self-compassion | Encouragement | Input | No
-Idea: Self-love and kindness | ? | | *Yes?*
+Idea: Self-love and kindness | Encouragement to write | | *Yes?*
 Schedule | Activity | Details | No
 Habits |
 Practices
@@ -10,6 +10,8 @@ Gratitude | Category | Entries | Yes
 Wisdom: Insights + Quotes | Title | Details | No
 
 Please and thank you
+
+> When asked by his attendant Ananda ”Would it be true to say that the cultivation of loving kindness and compassion is a part of our practice?” The Buddha replied, “No. It would not be true to say that the cultivation of loving kindness and compassion is part of our practice. It would be true to say that the cultivation of loving kindness and compassion is all of our practice.”
 
 **Gratitude for freedom from suffering**
 
