@@ -2,7 +2,7 @@
 Journal name | Left side list | Central area | Growth
 ---|---|---|---
 Self-compassion | Encouragement | Input | No
-Idea: Self-love and kindness | 
+Idea: Self-love and kindness | | *Yes?*
 Schedule | Activity | Details | No
 Habits |
 Practices
