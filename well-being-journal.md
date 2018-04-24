@@ -1,15 +1,18 @@
 
-* Self-compassion
-* Self-love and kindness
-* Schedule
-* Habits
-* Practices
-* Gratitude
-* Insights
-* Quotes
-* 
+Journal name | Left side list | Central area | Growth
+---|---|---|---
+Self-compassion | Encouragement | Input | No
+Idea: Self-love and kindness | 
+Schedule | Activity | Details | No
+Habits |
+Practices
+Gratitude | Category | Entries | Yes
+Insights | Title | Details | No
+Quotes
 
+Please and thank you
 
+**Gratitude for freedom from suffering**
 
 ### Right side area
 This is shared between all the tabs
