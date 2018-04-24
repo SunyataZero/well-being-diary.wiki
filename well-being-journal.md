@@ -7,8 +7,7 @@ Schedule | Activity | Details | No
 Habits |
 Practices
 Gratitude | Category | Entries | Yes
-Insights | Title | Details | No
-Quotes
+Wisdom: Insights + Quotes | Title | Details | No
 
 Please and thank you
 
