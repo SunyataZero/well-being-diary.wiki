@@ -5,7 +5,7 @@ Self-compassion | Encouragement | Input | No
 Idea: Self-love and kindness | Encouragement to write | | *Yes?*
 Schedule | Activity | Details | No
 Habits |
-Practices
+Practices |
 Gratitude | Category | Entries | Yes
 Wisdom: Insights + Quotes | Title | Details | No
 
