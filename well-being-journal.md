@@ -1,13 +1,12 @@
 
 Journal name | Left side list | Central area | Growth
 ---|---|---|---
-Self-compassion | Encouragement | Input | No
-Idea: Self-love and kindness | Encouragement to write | | *Yes?*
-Schedule | Activity | Details | No
-Habits |
-Practices |
+Self-compassion | Encouragement to write | Input | No
+Schedule+Habits+Practices | Activity | Details | No
 Gratitude | Category | Entries | Yes
 Wisdom: Insights + Quotes | Title | Details | No
+
+Idea: Self-love and kindness | Encouragement to write | | *Yes?*
 
 Please and thank you
 
