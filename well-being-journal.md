@@ -18,7 +18,17 @@ Please and thank you
 ### Right side area
 This is shared between all the tabs
 
+#### Notifications
 **Each *entry* and each *list item* can be configured to send a notification to the shared notification area**. Example: The user wants to answer a self-compassion question each day for a week like "what's the worst thing that happened to you today?"
+
+Please note that these are inside the application
+
+#### Filter and search
+
+Hashtags, search box
+
+How is the interaction with the different tabs? What happens for the self-compassion diary?
+
 
 
 
