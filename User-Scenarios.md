@@ -5,6 +5,7 @@
 * 
 
 gathas between actions
+
 these can be shown in the details area when noting is selected, shown for the time of day that is related to the gatha
 
 
