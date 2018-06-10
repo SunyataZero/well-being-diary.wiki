@@ -4,6 +4,10 @@
 * User wants to see what happened today
 * 
 
+gathas between actions
+these can be shown in the details area when noting is selected, shown for the time of day that is related to the gatha
+
+
 ## Goals
 
 * Reminding the users of a daily schedule (structure)
